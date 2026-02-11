@@ -80,7 +80,7 @@ Body Response:
 }
 ```
 
-**Crear un productos**  
+**Crear un producto**  
 `POST /api/product`  
 Body Request:  
 ```json
@@ -89,6 +89,20 @@ Body Request:
 	"stock":  int ,
 	"categoryId":  int ,
 	"price":  int
+}
+```  
+Body Response:  
+````json  
+{
+    "messages": [
+        {
+            "type": "success",
+            "text": "Producto creado"
+        }
+    ],
+    "data": {
+        "name": string
+    }
 }
 ```
 
