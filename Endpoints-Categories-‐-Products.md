@@ -1,7 +1,19 @@
 # Categories
 
 **Obtener todas las categorías**  
-`GET /api/categories`
+`GET /api/categories`  
+Body response:  
+```json  
+{
+  "messages": [],
+    "data": [
+        {
+            "id": int,
+            "name": string
+        },
+    ]
+}
+```
 
 **Obtener todos los productos de una categoría**  
 `GET /api/categories/:idCategory`
