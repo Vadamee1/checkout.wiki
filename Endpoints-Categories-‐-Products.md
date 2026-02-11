@@ -103,7 +103,7 @@ Body Response:
     "data": {
         "name": string
     }
-}
+}  
 ```
 
 ---
