@@ -2,7 +2,7 @@
 
 **Obtener todas las categorías**  
 `GET /api/categories`  
-Body response:  
+Body Response:  
 ```json  
 {
   "messages": [],
@@ -16,7 +16,24 @@ Body response:
 ```
 
 **Obtener todos los productos de una categoría**  
-`GET /api/categories/:idCategory`
+`GET /api/categories/:idCategory`  
+Body Response:  
+```json  
+{
+    "messages": [],
+    "data": {
+        "name": string,
+        "products": [
+            {
+                "id": int,
+                "name": strin,
+                "price": float,
+                "stock": int
+            },
+        ]
+    }
+}
+```
 
 **Crear una categoría**  
 `POST /api/categories`  
