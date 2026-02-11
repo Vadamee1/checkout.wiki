@@ -63,7 +63,22 @@ Body Response:
 # Products
 
 **Obtener un producto**  
-`GET /api/product/:idProduct`
+`GET /api/product/:idProduct`  
+Body Response:  
+```json  
+{
+    "messages": [],
+    "data": {
+        "id": int,
+        "name": string,
+        "price": float,
+        "category": {
+            "id": int,
+            "name": string
+        }
+    }
+}
+```
 
 **Crear un productos**  
 `POST /api/product`  
