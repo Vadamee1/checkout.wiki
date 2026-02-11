@@ -42,6 +42,20 @@ Body Request:
 {
   "name": "string"
 } 
+```  
+Body Response:  
+```json  
+{
+    "messages": [
+        {
+            "type": "success",
+            "text": string
+        }
+    ],
+    "data": {
+        "name": string
+    }
+}
 ```
 
 ---
